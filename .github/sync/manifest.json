@@ -1,0 +1,302 @@
+{
+  "autograd-l01-gradient-check-product-chain": {
+    "featured": 4,
+    "files": {
+      "implementation.py": {
+        "sha256": "190b0faa4c234d54946aa8852647389e23f2168bff921aea986c203360d64040",
+        "source": "study-plans/autograd-from-scratch/autograd-l01-gradient-check-product-chain/autograd-l01-gradient-check-product-chain.py"
+      }
+    },
+    "folder": "product_chain_gradient_checking",
+    "summary": "Analytical derivatives and forward difference estimates for a scalar computation graph.",
+    "title": "Product Chain Gradient Checking"
+  },
+  "calculus-hessian-convexity": {
+    "featured": 2,
+    "files": {
+      "implementation.py": {
+        "sha256": "0bdded07b47235f6e70ea6b27df2aca9ad47f974590327057d6829a9e7900012",
+        "source": "study-plans/math-calculus/calculus-hessian-convexity/calculus-hessian-convexity.py"
+      }
+    },
+    "folder": "hessian_matrix_and_convexity",
+    "summary": "Second order loss curvature and positive semidefiniteness using the Hessian spectrum.",
+    "title": "Hessian Matrix and Convexity of Linear Regression Loss"
+  },
+  "calculus-softmax-stability": {
+    "featured": 3,
+    "files": {
+      "implementation.py": {
+        "sha256": "1acd996819e812c2b232c98abaac3981ad0a3f58f3a76cfbd6edaca725466e55",
+        "source": "study-plans/math-calculus/calculus-softmax-stability/calculus-softmax-stability.py"
+      }
+    },
+    "folder": "softmax_numerical_stability",
+    "summary": "Direct and stable softmax calculations in the presence of floating point overflow or underflow.",
+    "title": "Softmax Numerical Stability and Log Sum Exp"
+  },
+  "la-hadamard-product": {
+    "featured": null,
+    "files": {
+      "implementation.py": {
+        "sha256": "4e60f2d3172b1246c5961b161de81df4f3371b75c7565863865d1b3720283995",
+        "source": "study-plans/math-linear-algebra/la-hadamard-product/la-hadamard-product.py"
+      }
+    },
+    "folder": "hadamard_product",
+    "summary": "Elementwise multiplication of matrices.",
+    "title": "Hadamard Product"
+  },
+  "la-whitening": {
+    "featured": 1,
+    "files": {
+      "implementation.py": {
+        "sha256": "d0bee1734d252190d4df0703a66e10df0c734442d63e05a5d2d6c9dc4af0c878",
+        "source": "study-plans/math-linear-algebra/la-whitening/la-whitening.py"
+      }
+    },
+    "folder": "whitening_transform",
+    "summary": "Sample covariance, eigendecomposition and variance rescaling, including rank deficient data.",
+    "title": "Whitening Transform"
+  },
+  "minmax-normalization": {
+    "featured": null,
+    "files": {
+      "implementation.py": {
+        "sha256": "2c421b466b9910d59b1e320e38bce9cc1254663925c43e383a83c428246b1369",
+        "source": "minmax-normalization/minmax-normalization.py"
+      }
+    },
+    "folder": "min_max_normalization",
+    "summary": "Feature rescaling to a fixed interval with constant column handling.",
+    "title": "Min Max Normalization"
+  },
+  "numpy-aggregation": {
+    "featured": null,
+    "files": {
+      "implementation.py": {
+        "sha256": "a98c2e9376867fdd3a356fa33efb12da9d870cdf70abf8acc7c9d938fb974c0f",
+        "source": "study-plans/numpy-basics/numpy-aggregation/numpy-aggregation.py"
+      }
+    },
+    "folder": "aggregation_functions",
+    "summary": "Array reductions over specified axes.",
+    "title": "Aggregation Functions"
+  },
+  "numpy-basic-indexing": {
+    "featured": null,
+    "files": {
+      "implementation.py": {
+        "sha256": "5aa3c0a682ee5c1561a761382b772aa325f388e52a7f77ee66031ded3c82fb1f",
+        "source": "study-plans/numpy-basics/numpy-basic-indexing/numpy-basic-indexing.py"
+      }
+    },
+    "folder": "basic_indexing",
+    "summary": "Extracting rectangular slices from a matrix.",
+    "title": "Basic Indexing"
+  },
+  "numpy-boolean-masking": {
+    "featured": null,
+    "files": {
+      "implementation.py": {
+        "sha256": "0791232ee266c8677eb5890ab1098f63f1be8a31558882c159e3f8be3d5c54ca",
+        "source": "study-plans/numpy-basics/numpy-boolean-masking/numpy-boolean-masking.py"
+      }
+    },
+    "folder": "boolean_masking",
+    "summary": "Filtering array elements and rows using Boolean conditions.",
+    "title": "Boolean Masking"
+  },
+  "numpy-col-scaling": {
+    "featured": null,
+    "files": {
+      "implementation.py": {
+        "sha256": "505df7fa590c50586568f16285acbb1292c7832a6f0d3063b8cdff90ba15ddfe",
+        "source": "study-plans/numpy-basics/numpy-col-scaling/numpy-col-scaling.py"
+      }
+    },
+    "folder": "column_scaling",
+    "summary": "Feature scaling using NumPy broadcasting.",
+    "title": "Column Scaling"
+  },
+  "numpy-fancy-indexing": {
+    "featured": null,
+    "files": {
+      "implementation.py": {
+        "sha256": "9e0931433788853ccb75d57a5cd6e32905fc853864e831f8b683c57ce149f262",
+        "source": "study-plans/numpy-basics/numpy-fancy-indexing/numpy-fancy-indexing.py"
+      }
+    },
+    "folder": "fancy_indexing",
+    "summary": "Selecting values using integer array indexing.",
+    "title": "Fancy Indexing"
+  },
+  "numpy-filter-extract": {
+    "featured": null,
+    "files": {
+      "implementation.py": {
+        "sha256": "e09cf8cbeed31d13f70a84aeaa6a446a713ac208b5b52792a1952f96e76709ca",
+        "source": "study-plans/numpy-basics/numpy-filter-extract/numpy-filter-extract.py"
+      }
+    },
+    "folder": "filter_and_extract",
+    "summary": "Selecting values with a threshold condition.",
+    "title": "Filter and Extract"
+  },
+  "numpy-mutation-trap": {
+    "featured": null,
+    "files": {
+      "implementation.py": {
+        "sha256": "21a179714557a55a655a85a12242377f61e2ab00453df9c6055e601b7c4c418d",
+        "source": "study-plans/numpy-basics/numpy-mutation-trap/numpy-mutation-trap.py"
+      }
+    },
+    "folder": "mutation_trap",
+    "summary": "Array views, independent copies and mutation behaviour.",
+    "title": "Mutation Trap"
+  },
+  "numpy-norm-gate": {
+    "featured": 5,
+    "files": {
+      "implementation.py": {
+        "sha256": "29e3561003e5b5579c4955f9f016eaa6bbc58bea3fbe3b99c2ca2f42c6f82f42",
+        "source": "study-plans/numpy-basics/numpy-norm-gate/numpy-norm-gate.py"
+      }
+    },
+    "folder": "norm_gated_linear_transform",
+    "summary": "Matrix multiplication followed by Euclidean norm based row selection.",
+    "title": "Norm Gated Linear Transform"
+  },
+  "numpy-normalize-columns": {
+    "featured": null,
+    "files": {
+      "implementation.py": {
+        "sha256": "dce8f4dbddb5e71a31823646b5bc1a44b67257dc13d3e75d218119cb732e5d1a",
+        "source": "study-plans/numpy-basics/numpy-normalize-columns/numpy-normalize-columns.py"
+      }
+    },
+    "folder": "normalize_columns",
+    "summary": "Column centering and standard deviation scaling.",
+    "title": "Normalize Columns"
+  },
+  "numpy-outer-sum": {
+    "featured": null,
+    "files": {
+      "implementation.py": {
+        "sha256": "4fecca32cb9839bf33dab5e34e9e0a82cd02d7fc07477c3bb41bb62d4cc7002e",
+        "source": "study-plans/numpy-basics/numpy-outer-sum/numpy-outer-sum.py"
+      }
+    },
+    "folder": "outer_sum",
+    "summary": "Pairwise sums using broadcasting.",
+    "title": "Outer Sum"
+  },
+  "numpy-pairwise-diff": {
+    "featured": null,
+    "files": {
+      "implementation.py": {
+        "sha256": "bbe81cdf65e5ffec8bd7fbe7d04a0fb4be50c2abfa75ba6115963a31b5c80463",
+        "source": "study-plans/numpy-basics/numpy-pairwise-diff/numpy-pairwise-diff.py"
+      }
+    },
+    "folder": "pairwise_differences",
+    "summary": "Pairwise vector differences through broadcasting.",
+    "title": "Pairwise Differences"
+  },
+  "numpy-reshape": {
+    "featured": null,
+    "files": {
+      "implementation.py": {
+        "sha256": "2ebdc709b8bc35aa05d0b65614033bd84e93227a465f9ad3e024f63b82672b39",
+        "source": "study-plans/numpy-basics/numpy-reshape/numpy-reshape.py"
+      }
+    },
+    "folder": "reshaping_arrays",
+    "summary": "Array dimensionality and layout operations.",
+    "title": "Reshaping Arrays"
+  },
+  "numpy-row-extremes": {
+    "featured": null,
+    "files": {
+      "implementation.py": {
+        "sha256": "989590b1d180b869f5f361cc4fa6cafc10351ca93407631855b184cb91632f38",
+        "source": "study-plans/numpy-basics/numpy-row-extremes/numpy-row-extremes.py"
+      }
+    },
+    "folder": "row_extremes",
+    "summary": "Finding extreme values and their indices along an axis.",
+    "title": "Row Extremes"
+  },
+  "numpy-row-scaling": {
+    "featured": null,
+    "files": {
+      "implementation.py": {
+        "sha256": "bd5fc803b3c7004238959e641176f72ceaa2a01607f24cdc60574f25f39cf201",
+        "source": "study-plans/numpy-basics/numpy-row-scaling/numpy-row-scaling.py"
+      }
+    },
+    "folder": "row_scaling",
+    "summary": "Scaling rows using aligned weights.",
+    "title": "Row Scaling"
+  },
+  "numpy-sort-argsort": {
+    "featured": null,
+    "files": {
+      "implementation.py": {
+        "sha256": "96f26d09edcc362acc83377a3257fdac78e1b0a751e0e498779694bcecea182f",
+        "source": "study-plans/numpy-basics/numpy-sort-argsort/numpy-sort-argsort.py"
+      }
+    },
+    "folder": "sort_and_argsort",
+    "summary": "Sorting arrays and retaining the corresponding element indices.",
+    "title": "Sort and Argsort"
+  },
+  "numpy-tile-diff": {
+    "featured": null,
+    "files": {
+      "implementation.py": {
+        "sha256": "3bfe7826c3d4c2e4b636cdc68c14582de2b7ac28e3a125b3d74ad9d7bce553b3",
+        "source": "study-plans/numpy-basics/numpy-tile-diff/numpy-tile-diff.py"
+      }
+    },
+    "folder": "tile_and_diff",
+    "summary": "Array repetition and finite differences.",
+    "title": "Tile and Diff"
+  },
+  "pytorch-tensor-arithmetic": {
+    "featured": null,
+    "files": {
+      "implementation.py": {
+        "sha256": "3586b541221663bd599e330be7c68f0646d75f46901a51043b6bb1c2ebd3914b",
+        "source": "study-plans/pytorch-basics/pytorch-tensor-arithmetic/pytorch-tensor-arithmetic.py"
+      }
+    },
+    "folder": "tensor_operations",
+    "summary": "Arithmetic, matrix operations and reductions on tensors.",
+    "title": "Tensor Operations"
+  },
+  "pytorch-tensor-reshape": {
+    "featured": null,
+    "files": {
+      "implementation.py": {
+        "sha256": "f09737222c166870b40f57893c227a8aa73b163051d4a9e0342653ce05d9a5e5",
+        "source": "study-plans/pytorch-basics/pytorch-tensor-reshape/pytorch-tensor-reshape.py"
+      }
+    },
+    "folder": "tensor_shape_manipulation",
+    "summary": "Tensor dimensionality changes in PyTorch.",
+    "title": "Tensor Shape Manipulation"
+  },
+  "zscore-standardization": {
+    "featured": null,
+    "files": {
+      "implementation.py": {
+        "sha256": "93dd017a6108df282f6e5006708c9187f077fe091d7e3d0d797eed6bd1df1af0",
+        "source": "zscore-standardization/zscore-standardization.py"
+      }
+    },
+    "folder": "z_score_standardization",
+    "summary": "Feature centering and unit variance scaling.",
+    "title": "Z Score Standardization"
+  }
+}

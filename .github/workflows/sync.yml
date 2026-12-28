@@ -1,0 +1,45 @@
+name: Sync implementations
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 * * * *'
+  push:
+    branches: [main]
+    paths:
+      - '.github/sync/**'
+      - '.github/workflows/sync.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: implementation-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout portfolio
+        uses: actions/checkout@v4
+
+      - name: Read public submission repository
+        run: |
+          git -C "$RUNNER_TEMP" clone --no-tags https://github.com/DevAman9/TensorTonic-Solutions.git source
+
+      - name: Build catalogue
+        run: python3 .github/sync/sync.py "$RUNNER_TEMP/source" .
+
+      - name: Publish changes
+        run: |
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No changes"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Sync machine learning implementations"
+          git push origin HEAD:main
