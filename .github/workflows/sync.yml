@@ -41,5 +41,52 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Sync machine learning implementations"
+          python3 - <<'PY' > "$RUNNER_TEMP/commit-message.txt"
+          import json
+          import subprocess
+
+          def manifest(ref):
+              result = subprocess.run(
+                  ["git", "show", f"{ref}:.github/sync/manifest.json" if ref else ":.github/sync/manifest.json"],
+                  capture_output=True, text=True, check=True,
+              )
+              return json.loads(result.stdout)
+
+          before, after = manifest("HEAD"), manifest("")
+          added = sorted(
+              [entry["title"] for key, entry in after.items() if key not in before],
+              key=str.casefold,
+          )
+          revised = sorted(
+              [entry["title"] for key, entry in after.items()
+               if key in before and entry["files"] != before[key]["files"]],
+              key=str.casefold,
+          )
+
+          if len(added) == 1 and not revised:
+              subject = f"Add {added[0]}"
+          elif len(revised) == 1 and not added:
+              subject = f"Update {revised[0]}"
+          elif added and revised:
+              subject = f"Add {len(added)} and update {len(revised)} ML implementations"
+          elif added:
+              subject = f"Add {len(added)} ML implementations"
+          elif revised:
+              subject = f"Update {len(revised)} ML implementations"
+          else:
+              subject = "Update implementation catalogue"
+
+          # Keep long subjects readable while placing the exact titles in the body.
+          if len(subject) > 78:
+              subject = "Add ML implementation" if added else "Update ML implementation"
+
+          print(subject)
+          details = [f"Added: {title}" for title in added] + [
+              f"Updated: {title}" for title in revised
+          ]
+          if len(details) > 1 or (details and details[0].split(": ", 1)[1] not in subject):
+              print()
+              print("\n".join(details))
+          PY
+          git commit -F "$RUNNER_TEMP/commit-message.txt"
           git push origin HEAD:main
