@@ -1,70 +1,79 @@
 # Machine Learning Problems
 
-I am studying data science with a focus on mathematics and statistics. This repository is a record of the machine learning problems I work through as I learn the mathematics and implementation of each algorithm.
+<!-- badges:start -->
+[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
+[![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)](https://numpy.org/)
+[![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)](https://pytorch.org/)
+[![Licence: MIT](https://img.shields.io/badge/License-MIT-555555?style=flat-square)](LICENSE)
+[![Implementations](https://img.shields.io/badge/implementations-25-555555?style=flat-square)](#implementations)
+[![Sync implementations](https://github.com/DevAman9/machine_learning_problems/actions/workflows/sync.yml/badge.svg?branch=main)](https://github.com/DevAman9/machine_learning_problems/actions/workflows/sync.yml)
+<!-- badges:end -->
 
-My aim is to understand what is happening mathematically, implement it myself and be able to apply the same idea to an unfamiliar problem. I mainly use Python, NumPy and PyTorch. I refer to documentation and use hints when I get stuck, especially when learning a new topic.
+My implementations of machine learning problems in Python, using NumPy and PyTorch. I study data science with a focus on mathematics and statistics, and use these problems to work through the maths and implement it in code. I refer to documentation and hints when I get stuck.
+
+[Verified TensorTonic profile](https://www.tensortonic.com/profile/aman_bhatia9327)
+
+[Selected implementations](#selected-implementations) · [All implementations](#implementations) · [Usage](#usage)
 
 ## Selected implementations
 
 <!-- selected:start -->
-**[Whitening Transform](whitening_transform/)**
-
-Sample covariance, eigendecomposition and variance rescaling, including rank deficient data.
-
-**[Hessian Matrix and Convexity of Linear Regression Loss](hessian_matrix_and_convexity/)**
-
-Second order loss curvature and positive semidefiniteness using the Hessian spectrum.
-
-**[Softmax Numerical Stability and Log Sum Exp](softmax_numerical_stability/)**
-
-Direct and stable softmax calculations in the presence of floating point overflow or underflow.
-
-**[Product Chain Gradient Checking](product_chain_gradient_checking/)**
-
-Analytical derivatives and forward difference estimates for a scalar computation graph.
-
-**[Norm Gated Linear Transform](norm_gated_linear_transform/)**
-
-Matrix multiplication followed by Euclidean norm based row selection.
+| Implementation | Concepts |
+| :--- | :--- |
+| [Whitening Transform](whitening_transform/) | Sample covariance, eigendecomposition and variance rescaling, including rank deficient data. |
+| [Hessian Matrix and Convexity of Linear Regression Loss](hessian_matrix_and_convexity/) | Second order loss curvature and positive semidefiniteness using the Hessian spectrum. |
+| [Softmax Numerical Stability and Log Sum Exp](softmax_numerical_stability/) | Direct and stable softmax calculations in the presence of floating point overflow or underflow. |
+| [Product Chain Gradient Checking](product_chain_gradient_checking/) | Analytical derivatives and forward difference estimates for a scalar computation graph. |
+| [Norm Gated Linear Transform](norm_gated_linear_transform/) | Matrix multiplication followed by Euclidean norm based row selection. |
 <!-- selected:end -->
 
 ## Implementations
 
 <!-- catalogue:start -->
-**25 implementations**
+### Neural networks and differentiation
 
-1. [Aggregation Functions](aggregation_functions/)
-2. [Basic Indexing](basic_indexing/)
-3. [Boolean Masking](boolean_masking/)
-4. [Column Scaling](column_scaling/)
-5. [Fancy Indexing](fancy_indexing/)
-6. [Filter and Extract](filter_and_extract/)
-7. [Hadamard Product](hadamard_product/)
-8. [Hessian Matrix and Convexity of Linear Regression Loss](hessian_matrix_and_convexity/)
-9. [Min Max Normalization](min_max_normalization/)
-10. [Mutation Trap](mutation_trap/)
-11. [Norm Gated Linear Transform](norm_gated_linear_transform/)
-12. [Normalize Columns](normalize_columns/)
-13. [Outer Sum](outer_sum/)
-14. [Pairwise Differences](pairwise_differences/)
-15. [Product Chain Gradient Checking](product_chain_gradient_checking/)
-16. [Reshaping Arrays](reshaping_arrays/)
-17. [Row Extremes](row_extremes/)
-18. [Row Scaling](row_scaling/)
-19. [Softmax Numerical Stability and Log Sum Exp](softmax_numerical_stability/)
-20. [Sort and Argsort](sort_and_argsort/)
-21. [Tensor Operations](tensor_operations/)
-22. [Tensor Shape Manipulation](tensor_shape_manipulation/)
-23. [Tile and Diff](tile_and_diff/)
-24. [Whitening Transform](whitening_transform/)
-25. [Z Score Standardization](z_score_standardization/)
+* [Product Chain Gradient Checking](product_chain_gradient_checking/)
+
+### Linear algebra
+
+* [Hadamard Product](hadamard_product/)
+* [Norm Gated Linear Transform](norm_gated_linear_transform/)
+* [Whitening Transform](whitening_transform/)
+
+### Calculus and optimisation
+
+* [Hessian Matrix and Convexity of Linear Regression Loss](hessian_matrix_and_convexity/)
+
+### Numerical methods and preprocessing
+
+* [Min Max Normalization](min_max_normalization/)
+* [Normalize Columns](normalize_columns/)
+* [Softmax Numerical Stability and Log Sum Exp](softmax_numerical_stability/)
+* [Z Score Standardization](z_score_standardization/)
+
+### Array and tensor programming
+
+* [Aggregation Functions](aggregation_functions/)
+* [Basic Indexing](basic_indexing/)
+* [Boolean Masking](boolean_masking/)
+* [Column Scaling](column_scaling/)
+* [Fancy Indexing](fancy_indexing/)
+* [Filter and Extract](filter_and_extract/)
+* [Mutation Trap](mutation_trap/)
+* [Outer Sum](outer_sum/)
+* [Pairwise Differences](pairwise_differences/)
+* [Reshaping Arrays](reshaping_arrays/)
+* [Row Extremes](row_extremes/)
+* [Row Scaling](row_scaling/)
+* [Sort and Argsort](sort_and_argsort/)
+* [Tensor Operations](tensor_operations/)
+* [Tensor Shape Manipulation](tensor_shape_manipulation/)
+* [Tile and Diff](tile_and_diff/)
 <!-- catalogue:end -->
 
-Every problem has its own directory. Each directory contains my submitted implementation and a reference to the original problem. The solutions range from numerical programming exercises to more advanced mathematical and machine learning concepts.
+Each problem has its own directory at the root of the repository, with the submitted code and a link to the original exercise. The index is updated automatically when submissions are synced.
 
 ## Usage
-
-Clone this repository and install the dependencies needed for the implementation you want to explore.
 
 ```bash
 git clone https://github.com/DevAman9/machine_learning_problems.git
@@ -72,12 +81,12 @@ cd machine_learning_problems
 python -m pip install numpy torch
 ```
 
-Most implementations are individual functions rather than standalone applications. Open the relevant directory and inspect the function signature before passing in your own data.
+The implementations are mostly individual functions. Open the directory of interest and check the function signature for the expected inputs and outputs.
 
 ## Source and licence
 
-My practice submissions originate on [TensorTonic](https://www.tensortonic.com/). This repository keeps a separate copy of my submitted code and updates the implementation index automatically. The [original submission repository](https://github.com/DevAman9/TensorTonic-Solutions) remains unchanged.
+Problems are from [TensorTonic](https://www.tensortonic.com/). Submitted code is mirrored from my [original submission repository](https://github.com/DevAman9/TensorTonic-Solutions).
 
-My own implementation code and original documentation are available under the [MIT licence](LICENSE). TensorTonic's problem statements, official solutions, branding and other third party material are not covered by this licence.
+My implementation code and original documentation are available under the [MIT licence](LICENSE). TensorTonic's problem statements, official solutions, branding and other third party material are not covered by this licence.
 
 Amansingh Bhatia

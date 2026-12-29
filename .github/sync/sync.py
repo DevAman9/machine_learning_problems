@@ -131,6 +131,81 @@ def problem_readme(slug, entry):
     return "\n".join(lines)
 
 
+CATEGORY_ORDER = (
+    "Neural networks and differentiation",
+    "Linear algebra",
+    "Calculus and optimisation",
+    "Numerical methods and preprocessing",
+    "Probability and statistics",
+    "Classical machine learning",
+    "Array and tensor programming",
+    "Other implementations",
+)
+
+
+def category_for(slug, config):
+    # Explicit metadata wins; prefix rules group new submissions automatically.
+    category = config.get(slug, {}).get("category")
+    if category in CATEGORY_ORDER:
+        return category
+    if slug.startswith(("autograd-", "nn-", "dl-", "backprop-", "activation-")):
+        return "Neural networks and differentiation"
+    if slug.startswith(("la-", "linear-algebra-")):
+        return "Linear algebra"
+    if slug.startswith(("calculus-", "optimization-", "optimisation-")):
+        return "Calculus and optimisation"
+    if slug.startswith(("probability-", "prob-", "stats-", "statistics-")):
+        return "Probability and statistics"
+    if slug.startswith(("ml-", "regression-", "classification-", "clustering-")):
+        return "Classical machine learning"
+    if slug.startswith(("numpy-", "pytorch-", "tensor-")):
+        return "Array and tensor programming"
+    return "Other implementations"
+
+
+def table_text(value):
+    return safe_text(value).replace("|", "&#124;").replace("\n", " ")
+
+
+def render_readme(text, manifest, config):
+    count = len(manifest)
+    badges = (
+        "[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)\n"
+        "[![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)](https://numpy.org/)\n"
+        "[![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)](https://pytorch.org/)\n"
+        "[![Licence: MIT](https://img.shields.io/badge/License-MIT-555555?style=flat-square)](LICENSE)\n"
+        f"[![Implementations](https://img.shields.io/badge/implementations-{count}-555555?style=flat-square)](#implementations)\n"
+        "[![Sync implementations](https://github.com/DevAman9/machine_learning_problems/actions/workflows/sync.yml/badge.svg?branch=main)](https://github.com/DevAman9/machine_learning_problems/actions/workflows/sync.yml)"
+    )
+    selected = sorted(
+        (e for e in manifest.values() if e.get("featured") is not None),
+        key=lambda e: (e["featured"], e["title"].casefold()),
+    )
+    featured = "\n".join(
+        ["| Implementation | Concepts |", "| :--- | :--- |"] +
+        [
+            f"| [{table_text(e['title'])}]({e['folder']}/) | {table_text(e['summary'])} |"
+            for e in selected
+        ]
+    )
+    groups = {category: [] for category in CATEGORY_ORDER}
+    for slug, entry in manifest.items():
+        groups[category_for(slug, config)].append(entry)
+    sections = []
+    for category, entries in groups.items():
+        if not entries:
+            continue
+        ordered = sorted(entries, key=lambda e: e["title"].casefold())
+        links = "\n".join(
+            f"* [{safe_text(e['title'])}]({e['folder']}/)" for e in ordered
+        )
+        sections.append(f"### {category}\n\n{links}")
+    catalogue = "\n\n".join(sections)
+    text = replace_section(text, "badges", badges)
+    text = replace_section(text, "selected", featured)
+    return replace_section(text, "catalogue", catalogue)
+
+
 def sync(source, dest):
     source, dest = source.resolve(), dest.resolve()
     if source == dest or source in dest.parents or dest in source.parents:
@@ -183,26 +258,11 @@ def sync(source, dest):
             # A README without our markers belongs to the owner. Leave it alone.
 
     # Deliberately retain folders for submissions no longer present upstream.
-    selected = sorted(
-        (e for e in manifest.values() if e.get("featured") is not None),
-        key=lambda e: e["featured"],
-    )
-    featured = "\n\n".join(
-        f"**[{safe_text(e['title'])}]({e['folder']}/)**\n\n{safe_text(e['summary'])}"
-        for e in selected
-    )
-    ordered = sorted(manifest.values(), key=lambda e: e["title"].casefold())
-    catalogue = f"**{len(ordered)} implementations**\n\n" + "\n".join(
-        f"{i}. [{safe_text(e['title'])}]({e['folder']}/)"
-        for i, e in enumerate(ordered, 1)
-    )
     root = dest / "README.md"
     text = root.read_text(encoding="utf-8")
-    text = replace_section(text, "selected", featured)
-    text = replace_section(text, "catalogue", catalogue)
-    write(root, text)
+    write(root, render_readme(text, manifest, config))
     write(manifest_file, json.dumps(manifest, indent=2, sort_keys=True, ensure_ascii=False) + "\n")
-    print(f"Mirrored {len(sources)} current problems; {len(ordered)} in the catalogue")
+    print(f"Mirrored {len(sources)} current problems; {len(manifest)} in the catalogue")
 
 
 if __name__ == "__main__":

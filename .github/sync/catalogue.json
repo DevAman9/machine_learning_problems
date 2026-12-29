@@ -1,28 +1,170 @@
 {
-  "la-whitening": {"folder": "whitening_transform", "title": "Whitening Transform", "summary": "Sample covariance, eigendecomposition and variance rescaling, including rank deficient data.", "featured": 1},
-  "calculus-hessian-convexity": {"folder": "hessian_matrix_and_convexity", "title": "Hessian Matrix and Convexity of Linear Regression Loss", "summary": "Second order loss curvature and positive semidefiniteness using the Hessian spectrum.", "featured": 2},
-  "calculus-softmax-stability": {"folder": "softmax_numerical_stability", "title": "Softmax Numerical Stability and Log Sum Exp", "summary": "Direct and stable softmax calculations in the presence of floating point overflow or underflow.", "featured": 3},
-  "autograd-l01-gradient-check-product-chain": {"folder": "product_chain_gradient_checking", "title": "Product Chain Gradient Checking", "summary": "Analytical derivatives and forward difference estimates for a scalar computation graph.", "featured": 4},
-  "numpy-norm-gate": {"folder": "norm_gated_linear_transform", "title": "Norm Gated Linear Transform", "summary": "Matrix multiplication followed by Euclidean norm based row selection.", "featured": 5},
-  "la-hadamard-product": {"folder": "hadamard_product", "title": "Hadamard Product", "summary": "Elementwise multiplication of matrices."},
-  "minmax-normalization": {"folder": "min_max_normalization", "title": "Min Max Normalization", "summary": "Feature rescaling to a fixed interval with constant column handling."},
-  "numpy-aggregation": {"folder": "aggregation_functions", "title": "Aggregation Functions", "summary": "Array reductions over specified axes."},
-  "numpy-basic-indexing": {"folder": "basic_indexing", "title": "Basic Indexing", "summary": "Extracting rectangular slices from a matrix."},
-  "numpy-boolean-masking": {"folder": "boolean_masking", "title": "Boolean Masking", "summary": "Filtering array elements and rows using Boolean conditions."},
-  "numpy-col-scaling": {"folder": "column_scaling", "title": "Column Scaling", "summary": "Feature scaling using NumPy broadcasting."},
-  "numpy-fancy-indexing": {"folder": "fancy_indexing", "title": "Fancy Indexing", "summary": "Selecting values using integer array indexing."},
-  "numpy-filter-extract": {"folder": "filter_and_extract", "title": "Filter and Extract", "summary": "Selecting values with a threshold condition."},
-  "numpy-mutation-trap": {"folder": "mutation_trap", "title": "Mutation Trap", "summary": "Array views, independent copies and mutation behaviour."},
-  "numpy-normalize-columns": {"folder": "normalize_columns", "title": "Normalize Columns", "summary": "Column centering and standard deviation scaling."},
-  "numpy-outer-sum": {"folder": "outer_sum", "title": "Outer Sum", "summary": "Pairwise sums using broadcasting."},
-  "numpy-pairwise-diff": {"folder": "pairwise_differences", "title": "Pairwise Differences", "summary": "Pairwise vector differences through broadcasting."},
-  "numpy-reshape": {"folder": "reshaping_arrays", "title": "Reshaping Arrays", "summary": "Array dimensionality and layout operations."},
-  "numpy-row-extremes": {"folder": "row_extremes", "title": "Row Extremes", "summary": "Finding extreme values and their indices along an axis."},
-  "numpy-row-scaling": {"folder": "row_scaling", "title": "Row Scaling", "summary": "Scaling rows using aligned weights."},
-  "numpy-sort-argsort": {"folder": "sort_and_argsort", "title": "Sort and Argsort", "summary": "Sorting arrays and retaining the corresponding element indices."},
-  "numpy-tile-diff": {"folder": "tile_and_diff", "title": "Tile and Diff", "summary": "Array repetition and finite differences."},
-  "pytorch-tensor-arithmetic": {"folder": "tensor_operations", "title": "Tensor Operations", "summary": "Arithmetic, matrix operations and reductions on tensors."},
-  "pytorch-tensor-reshape": {"folder": "tensor_shape_manipulation", "title": "Tensor Shape Manipulation", "summary": "Tensor dimensionality changes in PyTorch."},
-  "sigmoid-numpy": {"folder": "sigmoid", "title": "Sigmoid", "summary": "Numerical evaluation of the sigmoid activation function."},
-  "zscore-standardization": {"folder": "z_score_standardization", "title": "Z Score Standardization", "summary": "Feature centering and unit variance scaling."}
+  "la-whitening": {
+    "folder": "whitening_transform",
+    "title": "Whitening Transform",
+    "summary": "Sample covariance, eigendecomposition and variance rescaling, including rank deficient data.",
+    "featured": 1,
+    "category": "Linear algebra"
+  },
+  "calculus-hessian-convexity": {
+    "folder": "hessian_matrix_and_convexity",
+    "title": "Hessian Matrix and Convexity of Linear Regression Loss",
+    "summary": "Second order loss curvature and positive semidefiniteness using the Hessian spectrum.",
+    "featured": 2,
+    "category": "Calculus and optimisation"
+  },
+  "calculus-softmax-stability": {
+    "folder": "softmax_numerical_stability",
+    "title": "Softmax Numerical Stability and Log Sum Exp",
+    "summary": "Direct and stable softmax calculations in the presence of floating point overflow or underflow.",
+    "featured": 3,
+    "category": "Numerical methods and preprocessing"
+  },
+  "autograd-l01-gradient-check-product-chain": {
+    "folder": "product_chain_gradient_checking",
+    "title": "Product Chain Gradient Checking",
+    "summary": "Analytical derivatives and forward difference estimates for a scalar computation graph.",
+    "featured": 4,
+    "category": "Neural networks and differentiation"
+  },
+  "numpy-norm-gate": {
+    "folder": "norm_gated_linear_transform",
+    "title": "Norm Gated Linear Transform",
+    "summary": "Matrix multiplication followed by Euclidean norm based row selection.",
+    "featured": 5,
+    "category": "Linear algebra"
+  },
+  "la-hadamard-product": {
+    "folder": "hadamard_product",
+    "title": "Hadamard Product",
+    "summary": "Elementwise multiplication of matrices.",
+    "category": "Linear algebra"
+  },
+  "minmax-normalization": {
+    "folder": "min_max_normalization",
+    "title": "Min Max Normalization",
+    "summary": "Feature rescaling to a fixed interval with constant column handling.",
+    "category": "Numerical methods and preprocessing"
+  },
+  "numpy-aggregation": {
+    "folder": "aggregation_functions",
+    "title": "Aggregation Functions",
+    "summary": "Array reductions over specified axes.",
+    "category": "Array and tensor programming"
+  },
+  "numpy-basic-indexing": {
+    "folder": "basic_indexing",
+    "title": "Basic Indexing",
+    "summary": "Extracting rectangular slices from a matrix.",
+    "category": "Array and tensor programming"
+  },
+  "numpy-boolean-masking": {
+    "folder": "boolean_masking",
+    "title": "Boolean Masking",
+    "summary": "Filtering array elements and rows using Boolean conditions.",
+    "category": "Array and tensor programming"
+  },
+  "numpy-col-scaling": {
+    "folder": "column_scaling",
+    "title": "Column Scaling",
+    "summary": "Feature scaling using NumPy broadcasting.",
+    "category": "Array and tensor programming"
+  },
+  "numpy-fancy-indexing": {
+    "folder": "fancy_indexing",
+    "title": "Fancy Indexing",
+    "summary": "Selecting values using integer array indexing.",
+    "category": "Array and tensor programming"
+  },
+  "numpy-filter-extract": {
+    "folder": "filter_and_extract",
+    "title": "Filter and Extract",
+    "summary": "Selecting values with a threshold condition.",
+    "category": "Array and tensor programming"
+  },
+  "numpy-mutation-trap": {
+    "folder": "mutation_trap",
+    "title": "Mutation Trap",
+    "summary": "Array views, independent copies and mutation behaviour.",
+    "category": "Array and tensor programming"
+  },
+  "numpy-normalize-columns": {
+    "folder": "normalize_columns",
+    "title": "Normalize Columns",
+    "summary": "Column centering and standard deviation scaling.",
+    "category": "Numerical methods and preprocessing"
+  },
+  "numpy-outer-sum": {
+    "folder": "outer_sum",
+    "title": "Outer Sum",
+    "summary": "Pairwise sums using broadcasting.",
+    "category": "Array and tensor programming"
+  },
+  "numpy-pairwise-diff": {
+    "folder": "pairwise_differences",
+    "title": "Pairwise Differences",
+    "summary": "Pairwise vector differences through broadcasting.",
+    "category": "Array and tensor programming"
+  },
+  "numpy-reshape": {
+    "folder": "reshaping_arrays",
+    "title": "Reshaping Arrays",
+    "summary": "Array dimensionality and layout operations.",
+    "category": "Array and tensor programming"
+  },
+  "numpy-row-extremes": {
+    "folder": "row_extremes",
+    "title": "Row Extremes",
+    "summary": "Finding extreme values and their indices along an axis.",
+    "category": "Array and tensor programming"
+  },
+  "numpy-row-scaling": {
+    "folder": "row_scaling",
+    "title": "Row Scaling",
+    "summary": "Scaling rows using aligned weights.",
+    "category": "Array and tensor programming"
+  },
+  "numpy-sort-argsort": {
+    "folder": "sort_and_argsort",
+    "title": "Sort and Argsort",
+    "summary": "Sorting arrays and retaining the corresponding element indices.",
+    "category": "Array and tensor programming"
+  },
+  "numpy-tile-diff": {
+    "folder": "tile_and_diff",
+    "title": "Tile and Diff",
+    "summary": "Array repetition and finite differences.",
+    "category": "Array and tensor programming"
+  },
+  "pytorch-tensor-arithmetic": {
+    "folder": "tensor_operations",
+    "title": "Tensor Operations",
+    "summary": "Arithmetic, matrix operations and reductions on tensors.",
+    "category": "Array and tensor programming"
+  },
+  "pytorch-tensor-reshape": {
+    "folder": "tensor_shape_manipulation",
+    "title": "Tensor Shape Manipulation",
+    "summary": "Tensor dimensionality changes in PyTorch.",
+    "category": "Array and tensor programming"
+  },
+  "sigmoid-numpy": {
+    "folder": "sigmoid",
+    "title": "Sigmoid",
+    "summary": "Numerical evaluation of the sigmoid activation function.",
+    "category": "Neural networks and differentiation"
+  },
+  "zscore-standardization": {
+    "folder": "z_score_standardization",
+    "title": "Z Score Standardization",
+    "summary": "Feature centering and unit variance scaling.",
+    "category": "Numerical methods and preprocessing"
+  },
+  "calculus-jacobian-layer": {
+    "folder": "jacobian_neural_network_layer",
+    "title": "Jacobian of a Neural Network Layer",
+    "summary": "Analytical Jacobian of a sigmoid layer and numerical verification using central differences.",
+    "featured": 0,
+    "category": "Neural networks and differentiation"
+  }
 }
