@@ -3,7 +3,7 @@
     "featured": 4,
     "files": {
       "implementation.py": {
-        "sha256": "190b0faa4c234d54946aa8852647389e23f2168bff921aea986c203360d64040",
+        "sha256": "fb12d0d9fe1dbb06300859cc5dcd1278581bd4217d3519dd67a830ff3ca69a91",
         "source": "study-plans/autograd-from-scratch/autograd-l01-gradient-check-product-chain/autograd-l01-gradient-check-product-chain.py"
       }
     },
@@ -22,6 +22,18 @@
     "folder": "hessian_matrix_and_convexity",
     "summary": "Second order loss curvature and positive semidefiniteness using the Hessian spectrum.",
     "title": "Hessian Matrix and Convexity of Linear Regression Loss"
+  },
+  "calculus-jacobian-layer": {
+    "featured": 0,
+    "files": {
+      "implementation.py": {
+        "sha256": "84456cbb0e029e67090e8b2b17e2500573659737e505959ddbd512a6b1663612",
+        "source": "study-plans/math-calculus/calculus-jacobian-layer/calculus-jacobian-layer.py"
+      }
+    },
+    "folder": "jacobian_neural_network_layer",
+    "summary": "Analytical Jacobian of a sigmoid layer and numerical verification using central differences.",
+    "title": "Jacobian of a Neural Network Layer"
   },
   "calculus-softmax-stability": {
     "featured": 3,

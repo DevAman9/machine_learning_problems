@@ -5,7 +5,7 @@
 [![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)](https://numpy.org/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)](https://pytorch.org/)
 [![Licence: MIT](https://img.shields.io/badge/License-MIT-555555?style=flat-square)](LICENSE)
-[![Implementations](https://img.shields.io/badge/implementations-25-555555?style=flat-square)](#implementations)
+[![Implementations](https://img.shields.io/badge/implementations-26-555555?style=flat-square)](#implementations)
 [![Sync implementations](https://github.com/DevAman9/machine_learning_problems/actions/workflows/sync.yml/badge.svg?branch=main)](https://github.com/DevAman9/machine_learning_problems/actions/workflows/sync.yml)
 <!-- badges:end -->
 
@@ -20,6 +20,7 @@ My implementations of machine learning problems in Python, using NumPy and PyTor
 <!-- selected:start -->
 | Implementation | Concepts |
 | :--- | :--- |
+| [Jacobian of a Neural Network Layer](jacobian_neural_network_layer/) | Analytical Jacobian of a sigmoid layer and numerical verification using central differences. |
 | [Whitening Transform](whitening_transform/) | Sample covariance, eigendecomposition and variance rescaling, including rank deficient data. |
 | [Hessian Matrix and Convexity of Linear Regression Loss](hessian_matrix_and_convexity/) | Second order loss curvature and positive semidefiniteness using the Hessian spectrum. |
 | [Softmax Numerical Stability and Log Sum Exp](softmax_numerical_stability/) | Direct and stable softmax calculations in the presence of floating point overflow or underflow. |
@@ -32,6 +33,7 @@ My implementations of machine learning problems in Python, using NumPy and PyTor
 <!-- catalogue:start -->
 ### Neural networks and differentiation
 
+* [Jacobian of a Neural Network Layer](jacobian_neural_network_layer/)
 * [Product Chain Gradient Checking](product_chain_gradient_checking/)
 
 ### Linear algebra
